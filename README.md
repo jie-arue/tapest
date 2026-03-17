@@ -2,7 +2,7 @@
 
 [![Release](https://img.shields.io/github/v/release/jie-arue/tapest?label=RELEASE&color=blue)](https://github.com/jie-arue/tapest/releases)
 [![Downloads](https://img.shields.io/github/downloads/jie-arue/tapest/total?label=DOWNLOADS&color=brightgreen)](https://github.com/jie-arue/tapest/releases)
-[![Language](https://img.shields.io/github/languages/top/jie-arue/tapest?label=LANGUAGE&color=orange)](https://github.com/jie-arue/tapest)
+![Language](https://img.shields.io/badge/LANGUAGE-KOTLIN-orange)
 ![Platform](https://img.shields.io/badge/PLATFORM-ANDROID-4dc71f)
 
 **Tapest（タッペスト）** は、Androidデバイスでの操作体験をスムーズにするために開発された、軽量な**タップ支援＆メモリ解放ツール**です。
